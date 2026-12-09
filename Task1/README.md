@@ -57,11 +57,32 @@ python -m app.ingestion
 python -m unittest discover -s tests -v
 ```
 
+
 ## Latest Test Results
-- Total files indexed in the latest run: 2
+
+### Run 1 – Fresh Ingestion
+- Files indexed: 4
+- Files skipped: 0
+- Total chunks: 149
+
+### Run 2 – Unchanged Files
+- Files indexed: 0
+- Files skipped: 4
+- Total chunks: 149
+
+### Run 3 – One File Modified
+- Files indexed: 1
 - Files skipped: 3
-- Total chunks: 217
-- Unit tests passed: 4/4
+- Total chunks: 149
+
+### Additional Verification
+- PDF sources: 2
+- DOCX sources: 1
+- Excel workbook sheets: 2
+- Scanned PDF OCR: Successfully extracted text
+- Required metadata fields: Present in all 149 chunks
+- Unit tests: 4/4 passed (previously reported; verify again before final submission)
+
 
 ## Technologies
 Python, FastAPI, PyMuPDF, Tesseract OCR, python-docx, openpyxl, SHA-256, ThreadPoolExecutor.

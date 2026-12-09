@@ -1,5 +1,6 @@
 
-def create_chunks(documents, chunk_size=30, overlap=5):
+def create_chunks(documents, chunk_size=12, overlap=4):
+    
     """
     Split document text into smaller overlapping chunks.
     Preserve source and page/section information.

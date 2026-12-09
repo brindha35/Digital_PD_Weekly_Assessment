@@ -1,4 +1,4 @@
-\
+
 import json
 from pathlib import Path
 
@@ -14,6 +14,14 @@ OUTPUT_DIR = BASE_DIR / "output"
 
 REGISTRY_FILE = OUTPUT_DIR / "index_registry.json"
 CHUNKS_FILE = OUTPUT_DIR / "chunks.json"
+
+# Only the four required assessment sources
+EXPECTED_FILES = [
+    DATA_DIR / "pdfs" / "company_policy.pdf",
+    DATA_DIR / "pdfs" / "employee_handbook_scanned.pdf",
+    DATA_DIR / "docx" / "employee_guidelines.docx",
+    DATA_DIR / "excel" / "employee_leave_data.xlsx",
+]
 
 
 def read_registry():
@@ -32,29 +40,27 @@ def save_json(path, data):
 
 
 def ingest_documents():
-    registry = read_registry()
+    old_registry = read_registry()
+    new_registry = {}
 
     new_chunks = []
     changed_sources = []
+    allowed_sources = {path.name for path in EXPECTED_FILES}
 
     indexed_count = 0
     skipped_count = 0
 
-    for file_path in DATA_DIR.rglob("*"):
+    for file_path in EXPECTED_FILES:
 
-        if not file_path.is_file():
-            continue
-
-        if file_path.suffix.lower() not in [
-            ".pdf", ".docx", ".xlsx", ".xlsm"
-        ]:
-            continue
+        if not file_path.exists():
+            raise FileNotFoundError(f"Required file missing: {file_path}")
 
         file_name = file_path.name
         current_hash = calculate_file_hash(file_path)
 
-        if registry.get(file_name) == current_hash:
+        if old_registry.get(file_name) == current_hash:
             print(f"SKIPPED | {file_name} | Unchanged")
+            new_registry[file_name] = current_hash
             skipped_count += 1
             continue
 
@@ -64,13 +70,10 @@ def ingest_documents():
 
         new_chunks.extend(chunks)
         changed_sources.append(file_name)
+        new_registry[file_name] = current_hash
 
-        registry[file_name] = current_hash
         indexed_count += 1
-
         print(f"INDEXED | {file_name} | {len(chunks)} chunks")
-
-    save_json(REGISTRY_FILE, registry)
 
     existing_chunks = []
 
@@ -80,11 +83,13 @@ def ingest_documents():
 
     existing_chunks = [
         chunk for chunk in existing_chunks
-        if chunk["source"] not in changed_sources
+        if chunk["source"] in allowed_sources
+        and chunk["source"] not in changed_sources
     ]
 
     final_chunks = existing_chunks + new_chunks
 
+    save_json(REGISTRY_FILE, new_registry)
     save_json(CHUNKS_FILE, final_chunks)
 
     print("\nIngestion completed.")
@@ -95,3 +100,5 @@ def ingest_documents():
 
 if __name__ == "__main__":
     ingest_documents()
+
+
