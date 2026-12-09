@@ -1,0 +1,434 @@
+[
+    {
+        "method": "BM25",
+        "hits": 9,
+        "total_questions": 10,
+        "hit_rate": 0.9,
+        "details": [
+            {
+                "question_id": 1,
+                "question": "What is the leave record for L001?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    5,
+                    115,
+                    16
+                ]
+            },
+            {
+                "question_id": 2,
+                "question": "Find the leave details for L002.",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    6,
+                    16,
+                    37
+                ]
+            },
+            {
+                "question_id": 3,
+                "question": "Find the employee handbook with reference HR-HB-2026.",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    28,
+                    42,
+                    108
+                ]
+            },
+            {
+                "question_id": 4,
+                "question": "Find the employee guidelines document HR-GUIDE-2026.",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    42,
+                    43,
+                    29
+                ]
+            },
+            {
+                "question_id": 5,
+                "question": "What are the company's standard working hours?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    117,
+                    12,
+                    116
+                ]
+            },
+            {
+                "question_id": 6,
+                "question": "How should employees submit planned leave applications?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    34,
+                    37,
+                    36
+                ]
+            },
+            {
+                "question_id": 7,
+                "question": "Who approves leave requests and what factors are considered?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    127,
+                    16,
+                    17
+                ]
+            },
+            {
+                "question_id": 8,
+                "question": "How should employees inform their manager about emergency leave?",
+                "hit_at_3": 0,
+                "top_3_chunk_indices": [
+                    122,
+                    191,
+                    15
+                ]
+            },
+            {
+                "question_id": 9,
+                "question": "What permission is required before working from home?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    172,
+                    63,
+                    130
+                ]
+            },
+            {
+                "question_id": 10,
+                "question": "How should employees maintain attendance records?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    121,
+                    14,
+                    191
+                ]
+            }
+        ]
+    },
+    {
+        "method": "Vector",
+        "hits": 10,
+        "total_questions": 10,
+        "hit_rate": 1.0,
+        "details": [
+            {
+                "question_id": 1,
+                "question": "What is the leave record for L001?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    5,
+                    6,
+                    9
+                ]
+            },
+            {
+                "question_id": 2,
+                "question": "Find the leave details for L002.",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    6,
+                    5,
+                    9
+                ]
+            },
+            {
+                "question_id": 3,
+                "question": "Find the employee handbook with reference HR-HB-2026.",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    28,
+                    42,
+                    29
+                ]
+            },
+            {
+                "question_id": 4,
+                "question": "Find the employee guidelines document HR-GUIDE-2026.",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    42,
+                    29,
+                    28
+                ]
+            },
+            {
+                "question_id": 5,
+                "question": "What are the company's standard working hours?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    117,
+                    116,
+                    12
+                ]
+            },
+            {
+                "question_id": 6,
+                "question": "How should employees submit planned leave applications?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    34,
+                    37,
+                    126
+                ]
+            },
+            {
+                "question_id": 7,
+                "question": "Who approves leave requests and what factors are considered?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    127,
+                    129,
+                    124
+                ]
+            },
+            {
+                "question_id": 8,
+                "question": "How should employees inform their manager about emergency leave?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    128,
+                    17,
+                    100
+                ]
+            },
+            {
+                "question_id": 9,
+                "question": "What permission is required before working from home?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    63,
+                    172,
+                    130
+                ]
+            },
+            {
+                "question_id": 10,
+                "question": "How should employees maintain attendance records?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    121,
+                    14,
+                    193
+                ]
+            }
+        ]
+    },
+    {
+        "method": "Hybrid",
+        "hits": 10,
+        "total_questions": 10,
+        "hit_rate": 1.0,
+        "details": [
+            {
+                "question_id": 1,
+                "question": "What is the leave record for L001?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    5,
+                    125,
+                    16
+                ]
+            },
+            {
+                "question_id": 2,
+                "question": "Find the leave details for L002.",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    6,
+                    16,
+                    33
+                ]
+            },
+            {
+                "question_id": 3,
+                "question": "Find the employee handbook with reference HR-HB-2026.",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    28,
+                    42,
+                    114
+                ]
+            },
+            {
+                "question_id": 4,
+                "question": "Find the employee guidelines document HR-GUIDE-2026.",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    42,
+                    29,
+                    28
+                ]
+            },
+            {
+                "question_id": 5,
+                "question": "What are the company's standard working hours?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    117,
+                    12,
+                    116
+                ]
+            },
+            {
+                "question_id": 6,
+                "question": "How should employees submit planned leave applications?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    34,
+                    37,
+                    126
+                ]
+            },
+            {
+                "question_id": 7,
+                "question": "Who approves leave requests and what factors are considered?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    127,
+                    16,
+                    129
+                ]
+            },
+            {
+                "question_id": 8,
+                "question": "How should employees inform their manager about emergency leave?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    122,
+                    128,
+                    17
+                ]
+            },
+            {
+                "question_id": 9,
+                "question": "What permission is required before working from home?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    172,
+                    63,
+                    130
+                ]
+            },
+            {
+                "question_id": 10,
+                "question": "How should employees maintain attendance records?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    121,
+                    14,
+                    120
+                ]
+            }
+        ]
+    },
+    {
+        "method": "Hybrid + Reranker",
+        "hits": 10,
+        "total_questions": 10,
+        "hit_rate": 1.0,
+        "details": [
+            {
+                "question_id": 1,
+                "question": "What is the leave record for L001?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    5,
+                    7,
+                    8
+                ]
+            },
+            {
+                "question_id": 2,
+                "question": "Find the leave details for L002.",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    6,
+                    7,
+                    5
+                ]
+            },
+            {
+                "question_id": 3,
+                "question": "Find the employee handbook with reference HR-HB-2026.",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    28,
+                    27,
+                    42
+                ]
+            },
+            {
+                "question_id": 4,
+                "question": "Find the employee guidelines document HR-GUIDE-2026.",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    42,
+                    28,
+                    29
+                ]
+            },
+            {
+                "question_id": 5,
+                "question": "What are the company's standard working hours?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    117,
+                    12,
+                    25
+                ]
+            },
+            {
+                "question_id": 6,
+                "question": "How should employees submit planned leave applications?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    26,
+                    34,
+                    16
+                ]
+            },
+            {
+                "question_id": 7,
+                "question": "Who approves leave requests and what factors are considered?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    17,
+                    26,
+                    129
+                ]
+            },
+            {
+                "question_id": 8,
+                "question": "How should employees inform their manager about emergency leave?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    17,
+                    128,
+                    15
+                ]
+            },
+            {
+                "question_id": 9,
+                "question": "What permission is required before working from home?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    63,
+                    172,
+                    18
+                ]
+            },
+            {
+                "question_id": 10,
+                "question": "How should employees maintain attendance records?",
+                "hit_at_3": 1,
+                "top_3_chunk_indices": [
+                    121,
+                    14,
+                    26
+                ]
+            }
+        ]
+    }
+]
