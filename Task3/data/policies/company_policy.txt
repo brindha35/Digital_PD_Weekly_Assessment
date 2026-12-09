@@ -1,0 +1,16 @@
+# Company Policy
+
+## Working Hours
+Employees must work 8 hours per day, Monday to Friday.
+
+## Leave Policy
+Employees receive 20 days of annual leave per year.
+
+## Attendance
+Employees must mark attendance every working day.
+
+## Work From Home
+Employees can request work from home with manager approval.
+
+## Leave Approval
+All leave requests must be approved by the reporting manager.

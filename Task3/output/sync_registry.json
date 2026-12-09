@@ -1,0 +1,16 @@
+{
+    "drive_file_001": {
+        "filename": "company_policy.txt",
+        "connector": "Google Drive",
+        "last_synced_at": "2026-12-09T07:50:52.227155+00:00",
+        "sync_interval_hours": 6,
+        "status": "SYNCED"
+    },
+    "drive_file_002": {
+        "filename": "employee_policy.txt",
+        "connector": "Google Drive",
+        "last_synced_at": "2026-12-09T07:50:52.241768+00:00",
+        "sync_interval_hours": 6,
+        "status": "SYNCED"
+    }
+}

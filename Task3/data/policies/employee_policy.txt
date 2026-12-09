@@ -1,0 +1,16 @@
+# Employee Policy
+
+## Employee Benefits
+All full-time employees are eligible for company benefits.
+
+## Leave Balance
+Employees can check their available leave balance using their employee ID.
+
+## Sick Leave
+Employees can request sick leave when they are unwell.
+
+## Casual Leave
+Employees can request casual leave with prior manager approval.
+
+## Employee Data
+Employees can access only their own personal employment information.

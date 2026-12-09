@@ -1,0 +1,11 @@
+# HR Confidential Salary Policy
+
+ACCESS LEVEL: HR_ONLY
+
+Salary revision is reviewed annually by the Human Resources department.
+
+Salary increments depend on employee performance, experience, and company budget.
+
+Salary information is confidential and only authorized HR personnel can access it.
+
+All salary revisions require HR manager approval.
