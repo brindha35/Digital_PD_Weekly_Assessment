@@ -1,0 +1,2606 @@
+[
+    {
+        "text": "employee_id: 101, employee_name: Arun, department: HR, allowed_role: HR",
+        "source": "employee_leave_data.xlsx",
+        "page_or_section": "Sheet: Employees",
+        "created_date": "2026-12-09T06:20:08.909874+00:00",
+        "last_synced_at": "2026-12-09T06:20:08.909874+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "employee_id: 102, employee_name: Priya, department: IT, allowed_role: Employee",
+        "source": "employee_leave_data.xlsx",
+        "page_or_section": "Sheet: Employees",
+        "created_date": "2026-12-09T06:20:08.909874+00:00",
+        "last_synced_at": "2026-12-09T06:20:08.909874+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "employee_id: 103, employee_name: Karthik, department: Finance, allowed_role: Manager",
+        "source": "employee_leave_data.xlsx",
+        "page_or_section": "Sheet: Employees",
+        "created_date": "2026-12-09T06:20:08.909874+00:00",
+        "last_synced_at": "2026-12-09T06:20:08.909874+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "employee_id: 104, employee_name: Divya, department: HR, allowed_role: Employee",
+        "source": "employee_leave_data.xlsx",
+        "page_or_section": "Sheet: Employees",
+        "created_date": "2026-12-09T06:20:08.909874+00:00",
+        "last_synced_at": "2026-12-09T06:20:08.909874+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "employee_id: 105, employee_name: Rahul, department: IT, allowed_role: Manager",
+        "source": "employee_leave_data.xlsx",
+        "page_or_section": "Sheet: Employees",
+        "created_date": "2026-12-09T06:20:08.909874+00:00",
+        "last_synced_at": "2026-12-09T06:20:08.909874+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "leave_id: L001, employee_id: 101, leave_type: Casual, days: 2, status: Approved",
+        "source": "employee_leave_data.xlsx",
+        "page_or_section": "Sheet: Leave_Records",
+        "created_date": "2026-12-09T06:20:08.909874+00:00",
+        "last_synced_at": "2026-12-09T06:20:08.909874+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "leave_id: L002, employee_id: 102, leave_type: Sick, days: 3, status: Approved",
+        "source": "employee_leave_data.xlsx",
+        "page_or_section": "Sheet: Leave_Records",
+        "created_date": "2026-12-09T06:20:08.909874+00:00",
+        "last_synced_at": "2026-12-09T06:20:08.909874+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "leave_id: L003, employee_id: 103, leave_type: Annual, days: 5, status: Pending",
+        "source": "employee_leave_data.xlsx",
+        "page_or_section": "Sheet: Leave_Records",
+        "created_date": "2026-12-09T06:20:08.909874+00:00",
+        "last_synced_at": "2026-12-09T06:20:08.909874+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "leave_id: L004, employee_id: 104, leave_type: Casual, days: 1, status: Rejected",
+        "source": "employee_leave_data.xlsx",
+        "page_or_section": "Sheet: Leave_Records",
+        "created_date": "2026-12-09T06:20:08.909874+00:00",
+        "last_synced_at": "2026-12-09T06:20:08.909874+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "leave_id: L005, employee_id: 105, leave_type: Sick, days: 2, status: Approved",
+        "source": "employee_leave_data.xlsx",
+        "page_or_section": "Sheet: Leave_Records",
+        "created_date": "2026-12-09T06:20:08.909874+00:00",
+        "last_synced_at": "2026-12-09T06:20:08.909874+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "COMPANY POLICY HANDBOOK Company Name: Digital Solutions Pvt Ltd Document Type: Company Policy Version: 1.0 Created Date: 09 December 2026 1. Introduction This handbook explains the company policies, employee responsibilities,",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 1",
+        "created_date": "2026-12-09T06:20:09.936666+00:00",
+        "last_synced_at": "2026-12-09T06:20:09.936666+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "the company policies, employee responsibilities, workplace rules and operational procedures. All employees must understand and follow the policies described in this document. The Human Resources department is responsible for maintaining",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 1",
+        "created_date": "2026-12-09T06:20:09.936666+00:00",
+        "last_synced_at": "2026-12-09T06:20:09.936666+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "department is responsible for maintaining and updating company policies. 2. Working Hours The standard working hours are 9:00 AM to 6:00 PM, Monday to Friday. Employees must report to work",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 1",
+        "created_date": "2026-12-09T06:20:09.936666+00:00",
+        "last_synced_at": "2026-12-09T06:20:09.936666+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must report to work on time. Any delay must be communicated to the reporting manager. Employees are entitled to a one-hour lunch break. Additional breaks must follow department guidelines.",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 1",
+        "created_date": "2026-12-09T06:20:09.936666+00:00",
+        "last_synced_at": "2026-12-09T06:20:09.936666+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "breaks must follow department guidelines. 3. Attendance Policy Employees must maintain regular attendance and record their daily attendance through the company attendance system. Employees must inform their manager if they",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 1",
+        "created_date": "2026-12-09T06:20:09.936666+00:00",
+        "last_synced_at": "2026-12-09T06:20:09.936666+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "inform their manager if they are unable to attend work. Repeated unauthorized absence may result in disciplinary action. 4. Leave Policy Employees are eligible for annual leave according to their",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 1",
+        "created_date": "2026-12-09T06:20:09.936666+00:00",
+        "last_synced_at": "2026-12-09T06:20:09.936666+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "annual leave according to their employment agreement. All planned leave requests must be submitted through the HR portal. Managers are responsible for reviewing and approving leave requests. Emergency leave must",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 1",
+        "created_date": "2026-12-09T06:20:09.936666+00:00",
+        "last_synced_at": "2026-12-09T06:20:09.936666+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "leave requests. Emergency leave must be communicated to the manager as soon as possible. Leave approval depends on business requirements and available leave balance.",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 1",
+        "created_date": "2026-12-09T06:20:09.936666+00:00",
+        "last_synced_at": "2026-12-09T06:20:09.936666+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "5. Work From Home Policy Employees may request work from home with prior manager approval. Employees working remotely must remain available during official working hours. Company devices and confidential information",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 2",
+        "created_date": "2026-12-09T06:20:09.936666+00:00",
+        "last_synced_at": "2026-12-09T06:20:09.936666+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Company devices and confidential information must be protected while working remotely. 6. Information Security Employees must protect company information and confidential business records. Passwords must never be shared with other",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 2",
+        "created_date": "2026-12-09T06:20:09.936666+00:00",
+        "last_synced_at": "2026-12-09T06:20:09.936666+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "never be shared with other employees. Employees must not upload confidential company documents to unauthorized external websites. Any suspected security incident must immediately be reported to the IT department. 7.",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 2",
+        "created_date": "2026-12-09T06:20:09.936666+00:00",
+        "last_synced_at": "2026-12-09T06:20:09.936666+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "to the IT department. 7. Employee Code of Conduct Employees must maintain professional behavior and respect colleagues. Discrimination, harassment and workplace misconduct are prohibited. Employees must use company resources responsibly.",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 2",
+        "created_date": "2026-12-09T06:20:09.936666+00:00",
+        "last_synced_at": "2026-12-09T06:20:09.936666+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "must use company resources responsibly. 8. Data Privacy Employee personal information must only be accessed by authorized personnel. HR records must be stored securely. Employees must not disclose confidential employee",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 2",
+        "created_date": "2026-12-09T06:20:09.936666+00:00",
+        "last_synced_at": "2026-12-09T06:20:09.936666+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "must not disclose confidential employee information without proper authorization. 9. Policy Updates The company may update policies when business or regulatory requirements change. Employees are responsible for reviewing policy updates",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 2",
+        "created_date": "2026-12-09T06:20:09.936666+00:00",
+        "last_synced_at": "2026-12-09T06:20:09.936666+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "responsible for reviewing policy updates communicated by HR. 10. Contact Information For policy-related questions, employees may contact the Human Resources department. End of Document",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 2",
+        "created_date": "2026-12-09T06:20:09.936666+00:00",
+        "last_synced_at": "2026-12-09T06:20:09.936666+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "EMPLOYEE HANDBOOK Company: Digital Solutions Pvt Ltd Employee Guidelines 1. Every employee must follow company working hours from 9 AM to 6 PM. 2. Employees must record attendance every working",
+        "source": "employee_handbook_scanned.pdf",
+        "page_or_section": "Page 1",
+        "created_date": "2026-12-09T06:20:11.522652+00:00",
+        "last_synced_at": "2026-12-09T06:20:11.522652+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "must record attendance every working day. 3. Leave requests must be submitted through the HR portal. 4. Managers must approve planned leave requests. 5. Employees must protect confidential company information.",
+        "source": "employee_handbook_scanned.pdf",
+        "page_or_section": "Page 1",
+        "created_date": "2026-12-09T06:20:11.522652+00:00",
+        "last_synced_at": "2026-12-09T06:20:11.522652+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "must protect confidential company information. 6. Work from home requires prior manager approval. 7. Employees must maintain professional behavior. 8. HR is responsible for maintaining employee records. Document Reference: HR-HB-2026",
+        "source": "employee_handbook_scanned.pdf",
+        "page_or_section": "Page 1",
+        "created_date": "2026-12-09T06:20:11.522652+00:00",
+        "last_synced_at": "2026-12-09T06:20:11.522652+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "employee records. Document Reference: HR-HB-2026 Created Date: 09 December 2026",
+        "source": "employee_handbook_scanned.pdf",
+        "page_or_section": "Page 1",
+        "created_date": "2026-12-09T06:20:11.522652+00:00",
+        "last_synced_at": "2026-12-09T06:20:11.522652+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "EMPLOYEE GUIDELINES",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Company: Digital Solutions Pvt Ltd",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "1. Employee Responsibilities",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must complete assigned tasks within deadlines and communicate work-related issues to their managers.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "2. Leave Application",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must submit leave applications through the HR portal with leave type, start date, end date and reason.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "3. Leave Approval",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Managers must review leave applications based on team availability and business requirements.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must wait for approval before taking planned leave.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "4. Remote Work",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Remote employees must attend scheduled meetings and remain available during working hours.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "5. Confidentiality",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must not share confidential company or employee information with unauthorized persons.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Document Reference: HR-GUIDE-2026",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must follow the updated document submission guidelines.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "11. EMPLOYEE CODE OF CONDUCT",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "1. Employees must treat colleagues, customers and visitors with respect.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "2. Employees must maintain professional communication in the workplace.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "3. Employees must follow company rules and procedures.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "4. Employees must avoid conflicts of interest.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "5. Employees must not misuse company property.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "6. Employees must maintain punctuality and discipline.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "7. Employees must report unethical activities to HR.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "8. Employees must maintain confidentiality of company information.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "12. INFORMATION SECURITY POLICY",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "1. Employees must use strong passwords for company accounts.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "2. Passwords must not be shared with other employees.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "3. Employees must lock their computers when leaving their desks.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "4. Confidential files must be stored in approved company systems.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "5. Employees must not download unauthorized software.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "6. Suspicious emails must be reported to the IT department.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "7. Company data must not be shared with unauthorized persons.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "8. Employees must follow cybersecurity instructions.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "13. WORK FROM HOME POLICY",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "1. Employees must obtain manager approval before working from home.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "2. Employees must remain available during official working hours.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "3. Employees must attend scheduled online meetings.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "4. Employees must maintain a productive working environment.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "5. Company devices must be used responsibly.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "6. Employees must protect confidential information while working remotely.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "7. Work progress must be updated to the reporting manager.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "8. Employees must follow the same attendance rules as office employees.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "14. PERFORMANCE MANAGEMENT",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "1. Employee performance will be reviewed periodically.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "2. Managers must provide constructive feedback.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "3. Employees must complete assigned responsibilities on time.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "4. Performance goals must be discussed between employees and managers.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "5. Training support may be provided when improvement is required.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "6. Outstanding performance may be recognized by management.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "7. Performance records must be maintained by HR.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "15. TRAINING AND DEVELOPMENT",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "1. Employees may participate in training programs.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "2. Mandatory training must be completed within the assigned period.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "3. Employees should improve their technical and professional skills.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "4. Managers may recommend training based on job requirements.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "5. Training attendance must be recorded.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "6. Employees are encouraged to share their learning with colleagues.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "16. WORKPLACE SAFETY",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "1. Employees must follow workplace safety instructions.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "2. Emergency exits must remain accessible.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "3. Accidents and unsafe conditions must be reported immediately.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "4. Employees must keep their work areas clean.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "5. Electrical equipment must be used safely.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "6. Emergency procedures must be followed during incidents.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "GRIEVANCE HANDLING",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees may raise workplace concerns with HR.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "All grievances must be treated confidentially.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "HR will review submitted complaints.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must provide accurate information during investigations.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Management will take appropriate action based on findings.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must not face retaliation for raising genuine concerns.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "EMPLOYEE EXIT POLICY",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must submit a formal resignation to their manager.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "The applicable notice period must be followed.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must complete assigned handover responsibilities.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Company property must be returned before the final working day.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "HR will complete exit documentation.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Final settlement will be processed according to company procedures.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Access to company systems will be withdrawn after separation.",
+        "source": "employee_guidelines.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.735750+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.735750+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "COMPANY POLICY HANDBOOK",
+        "source": "company_policy.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Company Name: Digital Solutions Pvt Ltd",
+        "source": "company_policy.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Document Type: Company Policy",
+        "source": "company_policy.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Version: 1.0",
+        "source": "company_policy.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Created Date: 09 December 2026",
+        "source": "company_policy.docx",
+        "page_or_section": "General",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Introduction",
+        "source": "company_policy.docx",
+        "page_or_section": "Introduction",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "This handbook explains the company policies, employee responsibilities, workplace rules and operational procedures. All employees must understand and follow the policies described in this document.",
+        "source": "company_policy.docx",
+        "page_or_section": "Introduction",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "The Human Resources department is responsible for maintaining and updating company policies.",
+        "source": "company_policy.docx",
+        "page_or_section": "Introduction",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Working Hours",
+        "source": "company_policy.docx",
+        "page_or_section": "Working Hours",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "The standard working hours are 9:00 AM to 6:00 PM, Monday to Friday.",
+        "source": "company_policy.docx",
+        "page_or_section": "Working Hours",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must report to work on time. Any delay must be communicated to the reporting manager.",
+        "source": "company_policy.docx",
+        "page_or_section": "Working Hours",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees are entitled to a one-hour lunch break. Additional breaks must follow department guidelines.",
+        "source": "company_policy.docx",
+        "page_or_section": "Working Hours",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Attendance Policy",
+        "source": "company_policy.docx",
+        "page_or_section": "Attendance Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must maintain regular attendance and record their daily attendance through the company attendance system.",
+        "source": "company_policy.docx",
+        "page_or_section": "Attendance Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must inform their manager if they are unable to attend work.",
+        "source": "company_policy.docx",
+        "page_or_section": "Attendance Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Repeated unauthorized absence may result in disciplinary action.",
+        "source": "company_policy.docx",
+        "page_or_section": "Attendance Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Leave Policy",
+        "source": "company_policy.docx",
+        "page_or_section": "Leave Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees are eligible for annual leave according to their employment agreement.",
+        "source": "company_policy.docx",
+        "page_or_section": "Leave Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "All planned leave requests must be submitted through the HR portal.",
+        "source": "company_policy.docx",
+        "page_or_section": "Leave Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Managers are responsible for reviewing and approving leave requests.",
+        "source": "company_policy.docx",
+        "page_or_section": "Leave Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Emergency leave must be communicated to the manager as soon as possible.",
+        "source": "company_policy.docx",
+        "page_or_section": "Leave Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Leave approval depends on business requirements and available leave balance.",
+        "source": "company_policy.docx",
+        "page_or_section": "Leave Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Work From Home Policy",
+        "source": "company_policy.docx",
+        "page_or_section": "Work From Home Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees may request work from home with prior manager approval.",
+        "source": "company_policy.docx",
+        "page_or_section": "Work From Home Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees working remotely must remain available during official working hours.",
+        "source": "company_policy.docx",
+        "page_or_section": "Work From Home Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Company devices and confidential information must be protected while working remotely.",
+        "source": "company_policy.docx",
+        "page_or_section": "Work From Home Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Information Security",
+        "source": "company_policy.docx",
+        "page_or_section": "Information Security",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must protect company information and confidential business records.",
+        "source": "company_policy.docx",
+        "page_or_section": "Information Security",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Passwords must never be shared with other employees.",
+        "source": "company_policy.docx",
+        "page_or_section": "Information Security",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must not upload confidential company documents to unauthorized external websites.",
+        "source": "company_policy.docx",
+        "page_or_section": "Information Security",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Any suspected security incident must immediately be reported to the IT department.",
+        "source": "company_policy.docx",
+        "page_or_section": "Information Security",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employee Code of Conduct",
+        "source": "company_policy.docx",
+        "page_or_section": "Employee Code of Conduct",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must maintain professional behavior and respect colleagues.",
+        "source": "company_policy.docx",
+        "page_or_section": "Employee Code of Conduct",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Discrimination, harassment and workplace misconduct are prohibited.",
+        "source": "company_policy.docx",
+        "page_or_section": "Employee Code of Conduct",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must use company resources responsibly.",
+        "source": "company_policy.docx",
+        "page_or_section": "Employee Code of Conduct",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Data Privacy",
+        "source": "company_policy.docx",
+        "page_or_section": "Data Privacy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employee personal information must only be accessed by authorized personnel. HR records must be stored securely.",
+        "source": "company_policy.docx",
+        "page_or_section": "Data Privacy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must not disclose confidential employee information without proper authorization.",
+        "source": "company_policy.docx",
+        "page_or_section": "Data Privacy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Policy Updates",
+        "source": "company_policy.docx",
+        "page_or_section": "Policy Updates",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "The company may update policies when business or regulatory requirements change.",
+        "source": "company_policy.docx",
+        "page_or_section": "Policy Updates",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees are responsible for reviewing policy updates communicated by HR.",
+        "source": "company_policy.docx",
+        "page_or_section": "Policy Updates",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Contact Information",
+        "source": "company_policy.docx",
+        "page_or_section": "Contact Information",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "For policy-related questions, employees may contact the Human Resources department.",
+        "source": "company_policy.docx",
+        "page_or_section": "Contact Information",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "End of Document",
+        "source": "company_policy.docx",
+        "page_or_section": "Contact Information",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Additional Company Policy Sections",
+        "source": "company_policy.docx",
+        "page_or_section": "Additional Company Policy Sections",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "1. Employee Code of Conduct",
+        "source": "company_policy.docx",
+        "page_or_section": "1. Employee Code of Conduct",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must treat colleagues, customers and visitors with respect.",
+        "source": "company_policy.docx",
+        "page_or_section": "1. Employee Code of Conduct",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must maintain professional communication in the workplace.",
+        "source": "company_policy.docx",
+        "page_or_section": "1. Employee Code of Conduct",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must follow company rules and procedures.",
+        "source": "company_policy.docx",
+        "page_or_section": "1. Employee Code of Conduct",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must avoid conflicts of interest.",
+        "source": "company_policy.docx",
+        "page_or_section": "1. Employee Code of Conduct",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must not misuse company property.",
+        "source": "company_policy.docx",
+        "page_or_section": "1. Employee Code of Conduct",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must maintain punctuality and discipline.",
+        "source": "company_policy.docx",
+        "page_or_section": "1. Employee Code of Conduct",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must report unethical activities to HR.",
+        "source": "company_policy.docx",
+        "page_or_section": "1. Employee Code of Conduct",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must maintain confidentiality of company information.",
+        "source": "company_policy.docx",
+        "page_or_section": "1. Employee Code of Conduct",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "2. Information Security Policy",
+        "source": "company_policy.docx",
+        "page_or_section": "2. Information Security Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must use strong passwords for company accounts.",
+        "source": "company_policy.docx",
+        "page_or_section": "2. Information Security Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Passwords must not be shared with other employees.",
+        "source": "company_policy.docx",
+        "page_or_section": "2. Information Security Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must lock their computers when leaving their desks.",
+        "source": "company_policy.docx",
+        "page_or_section": "2. Information Security Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Confidential files must be stored in approved company systems.",
+        "source": "company_policy.docx",
+        "page_or_section": "2. Information Security Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must not download unauthorized software.",
+        "source": "company_policy.docx",
+        "page_or_section": "2. Information Security Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Suspicious emails must be reported to the IT department.",
+        "source": "company_policy.docx",
+        "page_or_section": "2. Information Security Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Company data must not be shared with unauthorized persons.",
+        "source": "company_policy.docx",
+        "page_or_section": "2. Information Security Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must follow cybersecurity instructions.",
+        "source": "company_policy.docx",
+        "page_or_section": "2. Information Security Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "3. Work From Home Policy",
+        "source": "company_policy.docx",
+        "page_or_section": "3. Work From Home Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must obtain manager approval before working from home.",
+        "source": "company_policy.docx",
+        "page_or_section": "3. Work From Home Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must remain available during official working hours.",
+        "source": "company_policy.docx",
+        "page_or_section": "3. Work From Home Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must attend scheduled online meetings.",
+        "source": "company_policy.docx",
+        "page_or_section": "3. Work From Home Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must maintain a productive working environment.",
+        "source": "company_policy.docx",
+        "page_or_section": "3. Work From Home Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Company devices must be used responsibly.",
+        "source": "company_policy.docx",
+        "page_or_section": "3. Work From Home Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must protect confidential information while working remotely.",
+        "source": "company_policy.docx",
+        "page_or_section": "3. Work From Home Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Work progress must be updated to the reporting manager.",
+        "source": "company_policy.docx",
+        "page_or_section": "3. Work From Home Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must follow the same attendance rules as office employees.",
+        "source": "company_policy.docx",
+        "page_or_section": "3. Work From Home Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "4. Performance Management",
+        "source": "company_policy.docx",
+        "page_or_section": "4. Performance Management",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employee performance will be reviewed periodically.",
+        "source": "company_policy.docx",
+        "page_or_section": "4. Performance Management",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Managers must provide constructive feedback.",
+        "source": "company_policy.docx",
+        "page_or_section": "4. Performance Management",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must complete assigned responsibilities on time.",
+        "source": "company_policy.docx",
+        "page_or_section": "4. Performance Management",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Performance goals must be discussed between employees and managers.",
+        "source": "company_policy.docx",
+        "page_or_section": "4. Performance Management",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Training support may be provided when improvement is required.",
+        "source": "company_policy.docx",
+        "page_or_section": "4. Performance Management",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Outstanding performance may be recognized by management.",
+        "source": "company_policy.docx",
+        "page_or_section": "4. Performance Management",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Performance records must be maintained by HR.",
+        "source": "company_policy.docx",
+        "page_or_section": "4. Performance Management",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "5. Training and Development",
+        "source": "company_policy.docx",
+        "page_or_section": "5. Training and Development",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees may participate in training programs.",
+        "source": "company_policy.docx",
+        "page_or_section": "5. Training and Development",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Mandatory training must be completed within the assigned period.",
+        "source": "company_policy.docx",
+        "page_or_section": "5. Training and Development",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees should improve their technical and professional skills.",
+        "source": "company_policy.docx",
+        "page_or_section": "5. Training and Development",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Managers may recommend training based on job requirements.",
+        "source": "company_policy.docx",
+        "page_or_section": "5. Training and Development",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Training attendance must be recorded.",
+        "source": "company_policy.docx",
+        "page_or_section": "5. Training and Development",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees are encouraged to share their learning with colleagues.",
+        "source": "company_policy.docx",
+        "page_or_section": "5. Training and Development",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "6. Workplace Safety",
+        "source": "company_policy.docx",
+        "page_or_section": "6. Workplace Safety",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must follow workplace safety instructions.",
+        "source": "company_policy.docx",
+        "page_or_section": "6. Workplace Safety",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Emergency exits must remain accessible.",
+        "source": "company_policy.docx",
+        "page_or_section": "6. Workplace Safety",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Accidents and unsafe conditions must be reported immediately.",
+        "source": "company_policy.docx",
+        "page_or_section": "6. Workplace Safety",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must keep their work areas clean.",
+        "source": "company_policy.docx",
+        "page_or_section": "6. Workplace Safety",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Electrical equipment must be used safely.",
+        "source": "company_policy.docx",
+        "page_or_section": "6. Workplace Safety",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Emergency procedures must be followed during incidents.",
+        "source": "company_policy.docx",
+        "page_or_section": "6. Workplace Safety",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "7. Grievance Handling",
+        "source": "company_policy.docx",
+        "page_or_section": "7. Grievance Handling",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees may raise workplace concerns with HR.",
+        "source": "company_policy.docx",
+        "page_or_section": "7. Grievance Handling",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "All grievances must be treated confidentially.",
+        "source": "company_policy.docx",
+        "page_or_section": "7. Grievance Handling",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "HR will review submitted complaints.",
+        "source": "company_policy.docx",
+        "page_or_section": "7. Grievance Handling",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must provide accurate information during investigations.",
+        "source": "company_policy.docx",
+        "page_or_section": "7. Grievance Handling",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Management will take appropriate action based on findings.",
+        "source": "company_policy.docx",
+        "page_or_section": "7. Grievance Handling",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must not face retaliation for raising genuine concerns.",
+        "source": "company_policy.docx",
+        "page_or_section": "7. Grievance Handling",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "8. Employee Exit Policy",
+        "source": "company_policy.docx",
+        "page_or_section": "8. Employee Exit Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must submit a formal resignation to their manager.",
+        "source": "company_policy.docx",
+        "page_or_section": "8. Employee Exit Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "The applicable notice period must be followed.",
+        "source": "company_policy.docx",
+        "page_or_section": "8. Employee Exit Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Employees must complete assigned handover responsibilities.",
+        "source": "company_policy.docx",
+        "page_or_section": "8. Employee Exit Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Company property must be returned before the final working day.",
+        "source": "company_policy.docx",
+        "page_or_section": "8. Employee Exit Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "HR will complete exit documentation.",
+        "source": "company_policy.docx",
+        "page_or_section": "8. Employee Exit Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Final settlement will be processed according to company procedures.",
+        "source": "company_policy.docx",
+        "page_or_section": "8. Employee Exit Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    },
+    {
+        "text": "Access to company systems will be withdrawn after separation.",
+        "source": "company_policy.docx",
+        "page_or_section": "8. Employee Exit Policy",
+        "created_date": "2026-12-09T06:34:51.802199+00:00",
+        "last_synced_at": "2026-12-09T06:34:51.802199+00:00",
+        "allowed_roles": [
+            "HR",
+            "Manager",
+            "Employee"
+        ]
+    }
+]

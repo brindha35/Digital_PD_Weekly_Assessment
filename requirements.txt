@@ -1,0 +1,11 @@
+
+fastapi
+uvicorn
+python-multipart
+pymupdf
+pytesseract
+Pillow
+python-docx
+openpyxl
+celery
+redis
