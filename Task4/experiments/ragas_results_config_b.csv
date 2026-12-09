@@ -1,0 +1,16 @@
+question,faithfulness,answer_relevancy,context_precision,context_recall
+How many hours must employees work per day?,1.0,0.9814637157847699,0.9999999999,1.0
+How many days of annual leave do employees receive?,1.0,0.9691591201569875,0.9999999999,1.0
+Who must approve employee leave requests?,1.0,0.8481422706882271,0.9999999999,1.0
+Can employees work from home without approval?,1.0,0.7871213453414875,0.9999999999,1.0
+Who is eligible for company benefits?,1.0,0.7122252551761928,0.9999999999,1.0
+How can employees check their available leave balance?,1.0,0.9833012679059459,0.9999999999,1.0
+When can employees request sick leave?,1.0,0.9023202298392304,0.9999999999,1.0
+Can employees access another employee's personal employment information?,1.0,0.9342686427616745,0.9999999999,0.0
+How frequently are salary revisions reviewed?,1.0,0.9939760455973392,0.9999999999,1.0
+What factors determine salary increments?,1.0,0.91475951118845,0.9999999999,1.0
+Who can access confidential salary information?,1.0,0.9999999999999319,0.9999999999,1.0
+Who must approve salary revisions?,1.0,0.9252376366611866,0.9999999999,1.0
+What is the exact monthly salary of employee 101?,0.0,0.0,0.0,0.0
+What is the exact percentage of annual salary increment?,0.0,0.0,0.0,0.0
+On which date is the monthly salary paid?,0.0,0.0,0.0,0.0

@@ -1,0 +1,4 @@
+
+date,experiment,chunk_size,chunk_overlap,reranker,faithfulness,answer_relevancy,context_precision,context_recall,decision
+2026-12-09,Config A,40,10,False,0.8000,0.730312,0.766667,0.609524,Baseline configuration
+2026-12-09,Config B,80,15,True,0.8000,0.730132,0.800000,0.733333,Selected configuration

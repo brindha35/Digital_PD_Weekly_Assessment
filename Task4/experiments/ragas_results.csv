@@ -1,0 +1,5 @@
+Metric,Config A,Config B
+faithfulness,0.8,0.8
+answer_relevancy,0.7303118619098636,0.7301316694067616
+context_precision,0.7666666666,0.79999999992
+context_recall,0.6095238095238095,0.7333333333333333

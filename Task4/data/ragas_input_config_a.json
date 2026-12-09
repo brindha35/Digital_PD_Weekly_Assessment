@@ -1,0 +1,209 @@
+[
+    {
+        "question": "How many hours must employees work per day?",
+        "answer": "Employees must work 8 hours per day.",
+        "contexts": [
+            "# Company Policy ## Working Hours Employees must work 8 hours per day, Monday to Friday. ## Leave Policy Employees receive 20 days of annual leave per year. ## Attendance Employees must mark attendance every working day. ## Work From",
+            "Employees must mark attendance every working day. ## Work From Home Employees can request work from home with manager approval. ## Leave Approval All leave requests must be approved by the reporting manager.",
+            "Leave Employees can request sick leave when they are unwell. ## Casual Leave Employees can request casual leave with prior manager approval. ## Employee Data Employees can access only their own personal employment information."
+        ],
+        "reference": "Employees must work 8 hours per day.",
+        "ground_truth": "Employees must work 8 hours per day.",
+        "source": "company_policy.txt",
+        "role": "employee",
+        "answerable": true
+    },
+    {
+        "question": "How many days of annual leave do employees receive?",
+        "answer": "Employees receive 20 days of annual leave per year.",
+        "contexts": [
+            "# Company Policy ## Working Hours Employees must work 8 hours per day, Monday to Friday. ## Leave Policy Employees receive 20 days of annual leave per year. ## Attendance Employees must mark attendance every working day. ## Work From",
+            "Leave Employees can request sick leave when they are unwell. ## Casual Leave Employees can request casual leave with prior manager approval. ## Employee Data Employees can access only their own personal employment information.",
+            "# Employee Policy ## Employee Benefits All full-time employees are eligible for company benefits. ## Leave Balance Employees can check their available leave balance using their employee ID. ## Sick Leave Employees can request sick leave when they are unwell."
+        ],
+        "reference": "Employees receive 20 days of annual leave per year.",
+        "ground_truth": "Employees receive 20 days of annual leave per year.",
+        "source": "company_policy.txt",
+        "role": "employee",
+        "answerable": true
+    },
+    {
+        "question": "Who must approve employee leave requests?",
+        "answer": "The reporting manager must approve leave requests.",
+        "contexts": [
+            "Employees must mark attendance every working day. ## Work From Home Employees can request work from home with manager approval. ## Leave Approval All leave requests must be approved by the reporting manager.",
+            "# Employee Policy ## Employee Benefits All full-time employees are eligible for company benefits. ## Leave Balance Employees can check their available leave balance using their employee ID. ## Sick Leave Employees can request sick leave when they are unwell.",
+            "# Company Policy ## Working Hours Employees must work 8 hours per day, Monday to Friday. ## Leave Policy Employees receive 20 days of annual leave per year. ## Attendance Employees must mark attendance every working day. ## Work From"
+        ],
+        "reference": "All leave requests must be approved by the reporting manager.",
+        "ground_truth": "All leave requests must be approved by the reporting manager.",
+        "source": "company_policy.txt",
+        "role": "employee",
+        "answerable": true
+    },
+    {
+        "question": "Can employees work from home without approval?",
+        "answer": "Employees can request work from home with manager approval.",
+        "contexts": [
+            "Employees must mark attendance every working day. ## Work From Home Employees can request work from home with manager approval. ## Leave Approval All leave requests must be approved by the reporting manager.",
+            "# Company Policy ## Working Hours Employees must work 8 hours per day, Monday to Friday. ## Leave Policy Employees receive 20 days of annual leave per year. ## Attendance Employees must mark attendance every working day. ## Work From",
+            "Leave Employees can request sick leave when they are unwell. ## Casual Leave Employees can request casual leave with prior manager approval. ## Employee Data Employees can access only their own personal employment information."
+        ],
+        "reference": "No. Employees can request work from home with manager approval.",
+        "ground_truth": "No. Employees can request work from home with manager approval.",
+        "source": "company_policy.txt",
+        "role": "employee",
+        "answerable": true
+    },
+    {
+        "question": "Who is eligible for company benefits?",
+        "answer": "All full-time employees are eligible for company benefits.",
+        "contexts": [
+            "# Employee Policy ## Employee Benefits All full-time employees are eligible for company benefits. ## Leave Balance Employees can check their available leave balance using their employee ID. ## Sick Leave Employees can request sick leave when they are unwell.",
+            "# Company Policy ## Working Hours Employees must work 8 hours per day, Monday to Friday. ## Leave Policy Employees receive 20 days of annual leave per year. ## Attendance Employees must mark attendance every working day. ## Work From"
+        ],
+        "reference": "All full-time employees are eligible for company benefits.",
+        "ground_truth": "All full-time employees are eligible for company benefits.",
+        "source": "employee_policy.txt",
+        "role": "employee",
+        "answerable": true
+    },
+    {
+        "question": "How can employees check their available leave balance?",
+        "answer": "Employees can check their available leave balance using their employee ID.",
+        "contexts": [
+            "# Employee Policy ## Employee Benefits All full-time employees are eligible for company benefits. ## Leave Balance Employees can check their available leave balance using their employee ID. ## Sick Leave Employees can request sick leave when they are unwell.",
+            "Leave Employees can request sick leave when they are unwell. ## Casual Leave Employees can request casual leave with prior manager approval. ## Employee Data Employees can access only their own personal employment information.",
+            "# Company Policy ## Working Hours Employees must work 8 hours per day, Monday to Friday. ## Leave Policy Employees receive 20 days of annual leave per year. ## Attendance Employees must mark attendance every working day. ## Work From"
+        ],
+        "reference": "Employees can check their available leave balance using their employee ID.",
+        "ground_truth": "Employees can check their available leave balance using their employee ID.",
+        "source": "employee_policy.txt",
+        "role": "employee",
+        "answerable": true
+    },
+    {
+        "question": "When can employees request sick leave?",
+        "answer": "Employees can request sick leave when they are unwell.",
+        "contexts": [
+            "# Employee Policy ## Employee Benefits All full-time employees are eligible for company benefits. ## Leave Balance Employees can check their available leave balance using their employee ID. ## Sick Leave Employees can request sick leave when they are unwell.",
+            "Leave Employees can request sick leave when they are unwell. ## Casual Leave Employees can request casual leave with prior manager approval. ## Employee Data Employees can access only their own personal employment information.",
+            "# Company Policy ## Working Hours Employees must work 8 hours per day, Monday to Friday. ## Leave Policy Employees receive 20 days of annual leave per year. ## Attendance Employees must mark attendance every working day. ## Work From"
+        ],
+        "reference": "Employees can request sick leave when they are unwell.",
+        "ground_truth": "Employees can request sick leave when they are unwell.",
+        "source": "employee_policy.txt",
+        "role": "employee",
+        "answerable": true
+    },
+    {
+        "question": "Can employees access another employee's personal employment information?",
+        "answer": "Employees cannot access another employee's personal employment information.",
+        "contexts": [
+            "Leave Employees can request sick leave when they are unwell. ## Casual Leave Employees can request casual leave with prior manager approval. ## Employee Data Employees can access only their own personal employment information.",
+            "own personal employment information.",
+            "# Employee Policy ## Employee Benefits All full-time employees are eligible for company benefits. ## Leave Balance Employees can check their available leave balance using their employee ID. ## Sick Leave Employees can request sick leave when they are unwell."
+        ],
+        "reference": "No. Employees can access only their own personal employment information.",
+        "ground_truth": "No. Employees can access only their own personal employment information.",
+        "source": "employee_policy.txt",
+        "role": "employee",
+        "answerable": true
+    },
+    {
+        "question": "How frequently are salary revisions reviewed?",
+        "answer": "Salary revisions are reviewed annually by the Human Resources department.",
+        "contexts": [
+            "is confidential and only authorized HR personnel can access it. All salary revisions require HR manager approval.",
+            "# HR Confidential Salary Policy ACCESS LEVEL: HR_ONLY Salary revision is reviewed annually by the Human Resources department. Salary increments depend on employee performance, experience, and company budget. Salary information is confidential and only authorized HR personnel can access it.",
+            "# Employee Policy ## Employee Benefits All full-time employees are eligible for company benefits. ## Leave Balance Employees can check their available leave balance using their employee ID. ## Sick Leave Employees can request sick leave when they are unwell."
+        ],
+        "reference": "Salary revision is reviewed annually by the Human Resources department.",
+        "ground_truth": "Salary revision is reviewed annually by the Human Resources department.",
+        "source": "hr_salary_policy.txt",
+        "role": "hr",
+        "answerable": true
+    },
+    {
+        "question": "What factors determine salary increments?",
+        "answer": "Employee performance, experience, and company budget determine salary increments.",
+        "contexts": [
+            "# HR Confidential Salary Policy ACCESS LEVEL: HR_ONLY Salary revision is reviewed annually by the Human Resources department. Salary increments depend on employee performance, experience, and company budget. Salary information is confidential and only authorized HR personnel can access it.",
+            "is confidential and only authorized HR personnel can access it. All salary revisions require HR manager approval."
+        ],
+        "reference": "Salary increments depend on employee performance, experience, and company budget.",
+        "ground_truth": "Salary increments depend on employee performance, experience, and company budget.",
+        "source": "hr_salary_policy.txt",
+        "role": "hr",
+        "answerable": true
+    },
+    {
+        "question": "Who can access confidential salary information?",
+        "answer": "Only authorized HR personnel can access confidential salary information.",
+        "contexts": [
+            "# HR Confidential Salary Policy ACCESS LEVEL: HR_ONLY Salary revision is reviewed annually by the Human Resources department. Salary increments depend on employee performance, experience, and company budget. Salary information is confidential and only authorized HR personnel can access it.",
+            "is confidential and only authorized HR personnel can access it. All salary revisions require HR manager approval.",
+            "Leave Employees can request sick leave when they are unwell. ## Casual Leave Employees can request casual leave with prior manager approval. ## Employee Data Employees can access only their own personal employment information."
+        ],
+        "reference": "Only authorized HR personnel can access salary information.",
+        "ground_truth": "Only authorized HR personnel can access salary information.",
+        "source": "hr_salary_policy.txt",
+        "role": "hr",
+        "answerable": true
+    },
+    {
+        "question": "Who must approve salary revisions?",
+        "answer": "HR manager must approve salary revisions.",
+        "contexts": [
+            "is confidential and only authorized HR personnel can access it. All salary revisions require HR manager approval.",
+            "# HR Confidential Salary Policy ACCESS LEVEL: HR_ONLY Salary revision is reviewed annually by the Human Resources department. Salary increments depend on employee performance, experience, and company budget. Salary information is confidential and only authorized HR personnel can access it.",
+            "Employees must mark attendance every working day. ## Work From Home Employees can request work from home with manager approval. ## Leave Approval All leave requests must be approved by the reporting manager."
+        ],
+        "reference": "All salary revisions require HR manager approval.",
+        "ground_truth": "All salary revisions require HR manager approval.",
+        "source": "hr_salary_policy.txt",
+        "role": "hr",
+        "answerable": true
+    },
+    {
+        "question": "What is the exact monthly salary of employee 101?",
+        "answer": "I don't know.",
+        "contexts": [
+            "# Company Policy ## Working Hours Employees must work 8 hours per day, Monday to Friday. ## Leave Policy Employees receive 20 days of annual leave per year. ## Attendance Employees must mark attendance every working day. ## Work From",
+            "the reporting manager.",
+            "# Employee Policy ## Employee Benefits All full-time employees are eligible for company benefits. ## Leave Balance Employees can check their available leave balance using their employee ID. ## Sick Leave Employees can request sick leave when they are unwell."
+        ],
+        "reference": "This information is not available in the provided policy documents.",
+        "ground_truth": "This information is not available in the provided policy documents.",
+        "source": "Not available",
+        "role": "employee",
+        "answerable": false
+    },
+    {
+        "question": "What is the exact percentage of annual salary increment?",
+        "answer": "I don't know",
+        "contexts": [
+            "# Company Policy ## Working Hours Employees must work 8 hours per day, Monday to Friday. ## Leave Policy Employees receive 20 days of annual leave per year. ## Attendance Employees must mark attendance every working day. ## Work From",
+            "the reporting manager.",
+            "Employees must mark attendance every working day. ## Work From Home Employees can request work from home with manager approval. ## Leave Approval All leave requests must be approved by the reporting manager."
+        ],
+        "reference": "This information is not available in the provided policy documents.",
+        "ground_truth": "This information is not available in the provided policy documents.",
+        "source": "Not available",
+        "role": "employee",
+        "answerable": false
+    },
+    {
+        "question": "On which date is the monthly salary paid?",
+        "answer": "I don't know.",
+        "contexts": [
+            "the reporting manager.",
+            "Employees must mark attendance every working day. ## Work From Home Employees can request work from home with manager approval. ## Leave Approval All leave requests must be approved by the reporting manager."
+        ],
+        "reference": "This information is not available in the provided policy documents.",
+        "ground_truth": "This information is not available in the provided policy documents.",
+        "source": "Not available",
+        "role": "employee",
+        "answerable": false
+    }
+]

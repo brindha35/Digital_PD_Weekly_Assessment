@@ -1,0 +1,123 @@
+
+[
+  {
+    "id": "Q01",
+    "question": "How many hours must employees work per day?",
+    "ground_truth": "Employees must work 8 hours per day.",
+    "source": "company_policy.txt",
+    "answerable": true,
+    "role": "employee"
+  },
+  {
+    "id": "Q02",
+    "question": "How many days of annual leave do employees receive?",
+    "ground_truth": "Employees receive 20 days of annual leave per year.",
+    "source": "company_policy.txt",
+    "answerable": true,
+    "role": "employee"
+  },
+  {
+    "id": "Q03",
+    "question": "Who must approve employee leave requests?",
+    "ground_truth": "All leave requests must be approved by the reporting manager.",
+    "source": "company_policy.txt",
+    "answerable": true,
+    "role": "employee"
+  },
+  {
+    "id": "Q04",
+    "question": "Can employees work from home without approval?",
+    "ground_truth": "No. Employees can request work from home with manager approval.",
+    "source": "company_policy.txt",
+    "answerable": true,
+    "role": "employee"
+  },
+  {
+    "id": "Q05",
+    "question": "Who is eligible for company benefits?",
+    "ground_truth": "All full-time employees are eligible for company benefits.",
+    "source": "employee_policy.txt",
+    "answerable": true,
+    "role": "employee"
+  },
+  {
+    "id": "Q06",
+    "question": "How can employees check their available leave balance?",
+    "ground_truth": "Employees can check their available leave balance using their employee ID.",
+    "source": "employee_policy.txt",
+    "answerable": true,
+    "role": "employee"
+  },
+  {
+    "id": "Q07",
+    "question": "When can employees request sick leave?",
+    "ground_truth": "Employees can request sick leave when they are unwell.",
+    "source": "employee_policy.txt",
+    "answerable": true,
+    "role": "employee"
+  },
+  {
+    "id": "Q08",
+    "question": "Can employees access another employee's personal employment information?",
+    "ground_truth": "No. Employees can access only their own personal employment information.",
+    "source": "employee_policy.txt",
+    "answerable": true,
+    "role": "employee"
+  },
+  {
+    "id": "Q09",
+    "question": "How frequently are salary revisions reviewed?",
+    "ground_truth": "Salary revision is reviewed annually by the Human Resources department.",
+    "source": "hr_salary_policy.txt",
+    "answerable": true,
+    "role": "hr"
+  },
+  {
+    "id": "Q10",
+    "question": "What factors determine salary increments?",
+    "ground_truth": "Salary increments depend on employee performance, experience, and company budget.",
+    "source": "hr_salary_policy.txt",
+    "answerable": true,
+    "role": "hr"
+  },
+  {
+    "id": "Q11",
+    "question": "Who can access confidential salary information?",
+    "ground_truth": "Only authorized HR personnel can access salary information.",
+    "source": "hr_salary_policy.txt",
+    "answerable": true,
+    "role": "hr"
+  },
+  {
+    "id": "Q12",
+    "question": "Who must approve salary revisions?",
+    "ground_truth": "All salary revisions require HR manager approval.",
+    "source": "hr_salary_policy.txt",
+    "answerable": true,
+    "role": "hr"
+  },
+  {
+    "id": "Q13",
+    "question": "What is the exact monthly salary of employee 101?",
+    "ground_truth": "This information is not available in the provided policy documents.",
+    "source": "Not available",
+    "answerable": false,
+    "role": "employee"
+  },
+  {
+    "id": "Q14",
+    "question": "What is the exact percentage of annual salary increment?",
+    "ground_truth": "This information is not available in the provided policy documents.",
+    "source": "Not available",
+    "answerable": false,
+    "role": "employee"
+  },
+  {
+    "id": "Q15",
+    "question": "On which date is the monthly salary paid?",
+    "ground_truth": "This information is not available in the provided policy documents.",
+    "source": "Not available",
+    "answerable": false,
+    "role": "employee"
+  }
+]
